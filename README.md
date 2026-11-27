@@ -6,3 +6,7 @@ https://www.instagram.com/pokeronpalk
 https://linktr.ee/PokeronpaLK
 
 by [@randomresh](https://randomresh.carrd.co)
+
+Was very sad when one day came the cancelation post, downloaded the whole thing to save it.
+## Next listed fragments are most likely wrong and made up from memory since some instagram posts seem to be missing:
+1025-1034
