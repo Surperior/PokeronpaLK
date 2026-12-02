@@ -9,6 +9,9 @@ by [@randomresh](https://randomresh.carrd.co)
 
 All frames sorted by hand.
 Was very sad when one day came the cancelation post, downloaded the whole thing to save it.
-## Listed fragments are most likely wrong and made up from memory since some instagram posts seem to be missing:
-Chapter 1: 1025-1034
-Chapter 1: 1431-1440
+## Listed fragments are most likely wrong because they're made up from memory since some instagram posts seem to be missing:
+Chapter 1: 1027-1036
+
+Chapter 1: 1433-1442
+
+Chapter 1: 2027-2036
